@@ -2,3 +2,5 @@
 # atoz is a clone website from [amazon](https://www.amazon.com)
 
 * [MVP List](https://github.com/GeniusSniper/atoz/wiki/MVP-List)
+
+[Database Schema](https://github.com/GeniusSniper/atoz/wiki/Database-Schema)
