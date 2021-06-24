@@ -3,4 +3,4 @@
 
 * [MVP List](https://github.com/GeniusSniper/atoz/wiki/MVP-List)
 
-[Database Schema](https://github.com/GeniusSniper/atoz/wiki/Database-Schema)
+* [Database Schema](https://github.com/GeniusSniper/atoz/wiki/Database-Schema)
