@@ -7,3 +7,5 @@ stars/ response feature
 category/cart/ prices
 
 search/ browsing history
+
+css/ comments
