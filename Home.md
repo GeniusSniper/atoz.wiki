@@ -9,4 +9,4 @@
 
 * [Front End Routes & Components](https://github.com/GeniusSniper/atoz/wiki/Front-End-Routes-&-Components)
 
-*[Back End Routes](https://github.com/GeniusSniper/atoz/wiki/Back-End-Routes)
+* [Back End Routes](https://github.com/GeniusSniper/atoz/wiki/Back-End-Routes)
