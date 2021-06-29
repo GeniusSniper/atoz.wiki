@@ -6,3 +6,5 @@
 * [Database Schema](https://github.com/GeniusSniper/atoz/wiki/Database-Schema)
 
 * [Sample State](https://github.com/GeniusSniper/atoz/wiki/Sample-State)
+
+* [Front End Routes & Components](https://github.com/GeniusSniper/atoz/wiki/Front-End-Routes-&-Components)
