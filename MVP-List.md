@@ -4,7 +4,7 @@ Atoz is a clone of [Amazon](amazon.com) - a shopping website where users purchas
 
 * start a server on live
 
-2. ### Home page/ User login (1 day)
+2. ### Home page/ User login (1.5 day)
 
 * adding nav buttons in the header to go from place to place
 * user login/logout and sign up
