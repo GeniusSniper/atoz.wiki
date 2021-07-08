@@ -1,4 +1,4 @@
-[user]
+## [user]
 | column name     |data type| not null, primary key |
 |-----------------|---------|-----------------------|
 | id              | integer | not null, primary key |
@@ -14,7 +14,7 @@
 //having cart and email and address hidden and not saving in the database
 
 
-[responses]
+## [responses]
 | column name |data type| not null, primary key |
 |-------------|---------|-----------------------|
 | id          | integer | not null, primary key |
@@ -24,7 +24,7 @@
 | updated_at  | datetime| not null              |
 
 
-[items]
+## [items]
 | column name |data type| not null, primary key |
 |-------------|---------|-----------------------|
 | id          | integer | not null, primary key |
@@ -36,7 +36,7 @@
 | updated_at  | datetime| not null              |
 
 
-[cart]
+## [cart]
 | column name        |data type| not null, primary key |
 |--------------------|---------|-----------------------|
 | id                 | integer | not null, primary key |
