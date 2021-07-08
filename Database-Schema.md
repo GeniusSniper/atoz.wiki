@@ -10,6 +10,7 @@
 | phone number    | integer | not null              |
 | created_at      | datetime| not null              |
 | updated_at      | datetime| not null              | 
+
 //having cart and email and address hidden and not saving in the database
 
 
