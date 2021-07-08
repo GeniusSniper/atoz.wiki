@@ -1,4 +1,6 @@
 [user]
+| column name     |data type| not null, primary key |
+|-----------------|---------|-----------------------|
 | id              | integer | not null, primary key |
 | username        | string  | not null              |
 | password digest | string  | not null              |
@@ -12,6 +14,8 @@
 
 
 [responses]
+| column name |data type| not null, primary key |
+|-------------|---------|-----------------------|
 | id          | integer | not null, primary key |
 | user_id     | integer | not null              |
 | item_id     | integer | not null              |
@@ -20,8 +24,9 @@
 
 
 [items]
-| id          | integer | not null, primary key |
+| column name |data type| not null, primary key |
 |-------------|---------|-----------------------|
+| id          | integer | not null, primary key |
 | name        | string  | not null              |
 | price       | integer | not null              |
 | number_left | integer | not null              |
@@ -31,6 +36,8 @@
 
 
 [cart]
+| column name        |data type| not null, primary key |
+|--------------------|---------|-----------------------|
 | id                 | integer | not null, primary key |
 | name               | string  | not null              |
 | price_of_each_item | integer | not null              |
