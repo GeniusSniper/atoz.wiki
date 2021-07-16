@@ -1,7 +1,35 @@
-Root > main > atoz controller > category/ user
+* Root
 
-when not log in 
-  Search/ category/ items/ reviews
+    * App
 
-when log in
-  comments/ cart/ purchase/ reply
+      * Nav
+
+          * NavLinks
+
+          * CurrentUser
+
+      * Main Component 
+
+### If not logged in:
+
+* `/`
+
+* `/login`
+
+* `/signup`
+
+* `/items/:id`
+
+* `/search`
+
+### if logged in:
+
+* `/`
+
+* `/items/:id`
+
+* `/items/:id/reviews/:id`
+
+* `/cart`
+
+* `/search`
