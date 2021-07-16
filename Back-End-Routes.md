@@ -1,15 +1,29 @@
-root page / staticpage#root
+## Home page
+* get / StaticPagesController#root
 
-session
-login post /api/session
-log out delete api/session
+## API Endpoints
 
-users
-cart get /api/user/id/cart/id
-reply get /api/user/id/item/id/reply/id
+### `users`
 
-reply 
-item get /api/item/id/reply/id
+* `post /api/user` - creating a user
 
-items
-show item get api/items/id
+
+### `session`
+
+* `post /api/session` - log in - returns current user information
+
+* `delete /api/session` - log out
+
+### `items`
+
+* `get /api/items` - return all items in the database
+
+* `get /api/items/:id` - return an item with the id
+
+### `reviews`
+
+* `post /api/reviews` - creating reviews only when logged in
+
+* `patch /api/reviews/:id` - editing the review with that id only with the creater user 
+
+* `delete /api/reviews/:id` - deleting the review with the id only with the creater user
